@@ -1,156 +1,58 @@
-# PEDRO JIMENEZ
+# Pedro Jiménez
 
-## Senior Full-Stack and Product Engineer
+**Senior full-stack and product engineer**
 
-pedroj.jimenezp@gmail.com
+**[pedrojimenezp.com](https://www.pedrojimenezp.com)** · [Full resume](https://www.pedrojimenezp.com/resume) · [Write to me](https://www.pedrojimenezp.com/#contact)
 
-+57-(301)-724-4854
+I have over 11 years of experience across frontend, backend, servers, and infrastructure, with strong foundations in architecture design and algorithms. I have adapted to every shift in technology through continuous learning, and today I work at the forefront of AI-assisted engineering: using agents, tools, and harnesses daily, and building custom tools such as Otto, a fully automated software factory.
 
-https://pedrojimenezp.com
+With a strong sense of UI/UX and quality, I focus on delivering real value to the companies I work for and to the people who use the products I help build.
 
-https://www.linkedin.com/in/pedro-jimenezp
+## Highlights
 
-Medellín, Colombia (UTC-5, US Eastern/Central hours)
+### Otto
 
-Open to contractor or EOR
+_Personal open source project_
 
-## Summary
+A fully automated software factory that takes each feature from idea to delivery, with live previews and pull requests so PMs, QA, and engineers can review and validate all the work.
 
-Senior Full-Stack Software Engineer with over **11 years** of experience across **frontend, backend, servers, and infrastructure**, with strong foundations in architecture design and algorithms. I have adapted to every shift in technology through continuous learning, and today I work at the forefront of **AI-assisted engineering**: using agents, tools, and harnesses daily, and building custom tools such as **Otto**, a fully automated software factory. With a strong sense of UI/UX and quality, I focus on delivering real value to the companies I work for and to the people who use the products I help build.
+### <img src="static/img/logos/niche.png" alt="" height="24" align="top"> Orchestrator
 
-## Experience
+_Niche (USA), 2025 – Present_
 
-### Niche (USA)
+A graph-based workflow engine that helped product teams build and ship declarative form flows with shared routing, skip logic, and UI state.
 
-**Senior Software Engineer** | Oct 2025 – Present | Remote
+### <img src="static/img/logos/jobbatical.png" alt="" height="24" align="top"> Fully automated infrastructure
 
-_EdTech platform for college and K-12 school search and discovery_
+_Jobbatical (Europe), 2020 – 2025_
 
-- Niche helps people find where they belong. I work on making it **easy, transparent and free** to research schools and enroll in them, with **Go** and **TypeScript** on the **frontend and the backend**.
+Led the migration from manual patching and updates using Terraform, Kubernetes, Go, and GCP. Improved CI/CD processes, reducing deployment times by around 30% - 50%.
 
-### Jobbatical (Europe)
+### <img src="static/img/logos/national-geographic.svg" alt="" height="24" align="top"> User data deletion for National Geographic
 
-**Senior Software Engineer** | Sep 2020 – Oct 2025 | Remote
+_Globant (Argentina), 2019 – 2020_
 
-_Relocation and immigration platform for companies hiring internationally_
+Built a GDPR-compliant system to automate user data deletion requests, using React.js and a serverless Node.js architecture on AWS.
 
-- Developed and maintained product features for the Jobbatical **SaaS** platform using **JavaScript/TypeScript, Go, React, Next.js, GraphQL, Express.js, and MongoDB**.
-- Designed and developed an automation system for recurring platform tasks, helping users complete routine work more efficiently.
-- Led the migration of infrastructure operations from manual patching and updates to **fully automated infrastructure** using **Terraform, Kubernetes, Go, and GCP**, including automated integrations with third-party services such as **Cloudflare** and **MongoDB Atlas**.
-- Conducted quarterly vulnerability assessments to ensure compliance with current security standards and maintain up-to-date risk awareness.
-- Led the migration of legacy systems to modern technologies using **JavaScript, Node.js, Go, and GCP**, including moving legacy cron job systems to a **serverless architecture**, improving maintainability, visibility, reliability, and developer experience.
-- Improved **CI/CD** processes using **Docker, GitHub Actions, and GCP** technologies, reducing deployment times by around **30% - 50%**, facilitating consistent, daily production updates.
+### <img src="static/img/logos/disney-plus.svg" alt="" height="24" align="top"> Metadata platform for Disney+
 
-### Globant (Argentina)
+_Globant (Argentina), 2019 – 2020_
 
-**Senior Node.js Developer** | Apr 2019 – Sep 2020 | Medellín, Colombia
+Contributed to a scalable platform helping manage content data for global distribution, using Node.js and Kafka.
 
-_Global digital engineering and IT services company_
+### <img src="static/img/logos/condor-labs.jpg" alt="" height="24" align="top"> Compliance platform for CE Broker
 
-**National Geographic (USA)**
+_Condor Labs (Colombia), 2016 – 2019_
 
-- Built a **GDPR-compliant system** to automate user data deletion requests using **React.js** on the frontend and a serverless **Node.js** architecture on **AWS** on the backend.
-- Maintained the backend APIs powering the National Geographic mobile application.
+Migrated a legacy platform used to manage compliance status for U.S. health professionals to a modern stack based on React, Node.js, MongoDB, Elasticsearch, and AWS.
 
-**Disney (USA)**
+## Contacts
 
-- Contributed to a scalable metadata platform supporting the **Disney+** streaming service, helping manage content data for global distribution using **Node.js** and **Kafka**.
+English or Spanish, both are fine. I'm also open to contract work, so tell me if you have something in mind.
 
-### Condor Labs (Colombia)
-
-**Software Engineer** | Jun 2016 – Mar 2019 | Cartagena, Colombia
-
-_Licensing and compliance software for U.S. healthcare professionals_
-
-**CE Broker (USA)**
-
-- Migrated a legacy platform used to manage compliance status for U.S. health professionals from **C#/.NET/Windows Server/Oracle** to a modern stack based on **React, Node.js, MongoDB, Elasticsearch, and AWS**, improving performance, deployment, and maintainability.
-- Developed a SaaS platform for health professionals in the U.S. to complete required courses and stay compliant with industry regulations.
-- Led the **R&D** team in evaluating technologies such as **Go, Prometheus, Grafana, and the TICK Stack** to improve platform performance, monitoring, and reliability.
-
-### Transportes Luz SAS (Colombia)
-
-**Software Developer** | Jan 2014 – Dec 2015 | Montería, Colombia
-
-_Regional transportation and logistics company_
-
-- Designed, developed, and maintained the company’s core operational desktop software using **C#, .NET, WPF, and MySQL**, which supported its logistics and operations for more than 5 years.
-
-## Education
-
-**University of Córdoba** | Jan 2010 – Dec 2015 | Montería, Colombia
-
-Bachelor's Degree in Software Engineering and Telecommunications
-
-## Languages
-
-- English: Full professional
-- Spanish: Native
-
-## Skills
-
-### Languages
-
-- JavaScript
-- TypeScript
-- Go
-- Bash
-
-### Full-Stack Development
-
-- Node.js
-- React.js
-- Next.js
-- HTML5
-- CSS3
-- WebSockets
-- SSE
-- GraphQL
-
-### Data & Messaging
-
-- PostgreSQL
-- MongoDB
-- DynamoDB
-- Elasticsearch
-- Redis
-- Kafka
-
-### DevOps & Infrastructure
-
-- Docker
-- Kubernetes
-- Terraform
-- Nginx
-- Linux
-- SSL
-- Cloudflare
-- OpenTelemetry
-- Prometheus
-- Grafana
-- GitHub Actions
-- CI/CD
-- Serverless
-- Observability
-
-### Cloud
-
-- GCP
-- AWS
-
-### AI-Assisted Engineering
-
-- Claude Code
-- AI agents
-- Agent harnesses
-- Software factory
-
-## Interests
-
-Information systems
-I'm passionate about complex information systems—understanding how they operate, communicate, share data, and remain secure and high-performing.
-
-Finance and Banking
-
-I have a strong interest in the inner workings of the financial system.
-I'm curious about how transactional services interconnect, support large-scale operations, and influence everyday life.
+- [Write to me](https://www.pedrojimenezp.com/#contact) on my website
+- [pedroj.jimenezp@gmail.com](mailto:pedroj.jimenezp@gmail.com)
+- +57-(301)-724-4854
+- [LinkedIn](https://www.linkedin.com/in/pedro-jimenezp)
+- Medellín, Colombia (UTC-5, US Eastern/Central hours)
+- Open to contractor or EOR
