@@ -1,6 +1,6 @@
 # PEDRO JIMENEZ
 
-## Senior Full-Stack Engineer | Product Engineering
+## Senior Full-Stack and Product Engineer
 
 pedroj.jimenezp@gmail.com
 
