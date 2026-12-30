@@ -1,6 +1,6 @@
 # PEDRO JIMENEZ
 
-## Sr. Software Engineer | Full-Stack Development
+## Senior Full-Stack and Product Engineer
 
 pedroj.jimenezp@gmail.com
 
@@ -8,106 +8,115 @@ pedroj.jimenezp@gmail.com
 
 https://pedrojimenezp.com
 
-Medellin, Colombia
+https://www.linkedin.com/in/pedro-jimenezp
+
+Medellín, Colombia (UTC-5, US Eastern/Central hours)
+
+Open to contractor or EOR
 
 ## Summary
 
-Software Engineer with over 9 years of professional experience in web development, with a strong focus on back-end systems, security and infrastructure.
-
-Skilled in building scalable platforms using Javascript, Node.js, Go, and modern Dev-Ops practices across AWS and GCP cloud providers.
-
-Passionate about code, software architecture, complex information systems, financial services, automation, and developer experience.
-Currently working remotely at Jobbatical, a European startup, leading infrastructure efforts and full-stack feature development.
+Senior Full-Stack Software Engineer with over **11 years** of experience across **frontend, backend, servers, and infrastructure**, with strong foundations in architecture design and algorithms. I have adapted to every shift in technology through continuous learning, and today I work at the forefront of **AI-assisted engineering**: using agents, tools, and harnesses daily, and building custom tools such as **Otto**, a fully automated software factory. With a strong sense of UI/UX and quality, I focus on delivering real value to the companies I work for and to the people who use the products I help build.
 
 ## Experience
 
-Senior Software Engineer
-Jobbatical
-09/2020 - Ongoing
-Remote
+### Niche (USA)
 
-- Develop and maintain key features for the Jobbatical SaaS platform
-- Designed and developed a system to automate daily tasks inside the platform, allowing users to automate repetitive tasks and reduce their time spent on non-critical work
-- Orchestrated a seamless migration of our infrastructure, moving from manually patches/updates to a fully automated infrastructure using Terraform, Kubernetes, and GCP
-- Conduct quarterly vulnerability assessments to ensure compliance with current security standards and maintain up-to-date risk awareness
-- Successfully automated the integration between our GCP infrastructure and third-party services like CloudFlare and MongoAtlas
-- Led an effort to remove several legacy systems by migrating them to new technologies using Javascript, Nodejs, and GCP, improving the overall development experience and maintenance
-- Improved CI/CD processes using Docker, Github Actions, and GCP technologies, reducing deployment times by around 30% - 50%, facilitating consistent, daily production updates
-- Migrated legacy CronJobs systems to a serverless architecture, improving the development experience, maintenance, visibility, and monitoring
+**Senior Software Engineer** | Oct 2025 – Present | Remote
 
-Senior Nodejs Developer
-Globant
-04/2019 - 09/2020
-Medellín, Colombia
+_EdTech platform for college and K-12 school search and discovery_
 
-- Worked for two big clients, National Geographic and Disney.
-- National Geographic (Client)
-- Built a GDPR-compliant system to automatically handle user data deletion requests
-- Maintained the back-end APIs powering the Nat Geo mobile application.
-- Disney (Client)
-- Was part of a team developing a scalable metadata system to support the Disney+ streaming service, managing content details for global distribution.
+- Niche helps people find where they belong. I work on making it **easy, transparent and free** to research schools and enroll in them, with **Go** and **TypeScript** on the **frontend and the backend**.
 
-Software Engineer
-Condorlabs
-06/2016 - 03/2019
-Cartagena, Colombia
+### Jobbatical (Europe)
 
-- Migrated a legacy system that managed the compliance status for health professionals in US from C#/.NET/Windows Server/Oracle to a modern stack with React/Node/Mongo/Elasticsearch/AWS, improving the overall performance, development, deployment and maintenance of the platform
-- Developed a SaaS platform for offering courses to health professionals in the U.S to stay compliance and up to date with US regulations
-- Led the Research and Development (R&D) team, implementing technologies to enhance platform performance, monitoring, and reliability, technologies such as Prometheus, Grafana, and the TICK Stack
+**Senior Software Engineer** | Sep 2020 – Oct 2025 | Remote
 
-Software Developer
-Transportes Luz S.A.S
-01/2014 - 12/2015
-Monteria, Colombia
+_Relocation and immigration platform for companies hiring internationally_
 
-- Designed, developed and maintained the company’s core operational desktop software using C#, .NET, WPF, and MySQL
-- The software supported the company's logistics and operations for over 5 years, until it was replaced with a new one
+- Developed and maintained product features for the Jobbatical **SaaS** platform using **JavaScript/TypeScript, Go, React, Next.js, GraphQL, Express.js, and MongoDB**.
+- Designed and developed an automation system for recurring platform tasks, helping users complete routine work more efficiently.
+- Led the migration of infrastructure operations from manual patching and updates to **fully automated infrastructure** using **Terraform, Kubernetes, Go, and GCP**, including automated integrations with third-party services such as **Cloudflare** and **MongoDB Atlas**.
+- Conducted quarterly vulnerability assessments to ensure compliance with current security standards and maintain up-to-date risk awareness.
+- Led the migration of legacy systems to modern technologies using **JavaScript, Node.js, Go, and GCP**, including moving legacy cron job systems to a **serverless architecture**, improving maintainability, visibility, reliability, and developer experience.
+- Improved **CI/CD** processes using **Docker, GitHub Actions, and GCP** technologies, reducing deployment times by around **30% - 50%**, facilitating consistent, daily production updates.
+
+### Globant (Argentina)
+
+**Senior Node.js Developer** | Apr 2019 – Sep 2020 | Medellín, Colombia
+
+_Global digital engineering and IT services company_
+
+**National Geographic (USA)**
+
+- Built a **GDPR-compliant system** to automate user data deletion requests using **React.js** on the frontend and a serverless **Node.js** architecture on **AWS** on the backend.
+- Maintained the backend APIs powering the National Geographic mobile application.
+
+**Disney (USA)**
+
+- Contributed to a scalable metadata platform supporting the **Disney+** streaming service, helping manage content data for global distribution using **Node.js** and **Kafka**.
+
+### Condor Labs (Colombia)
+
+**Software Engineer** | Jun 2016 – Mar 2019 | Cartagena, Colombia
+
+_Licensing and compliance software for U.S. healthcare professionals_
+
+**CE Broker (USA)**
+
+- Migrated a legacy platform used to manage compliance status for U.S. health professionals from **C#/.NET/Windows Server/Oracle** to a modern stack based on **React, Node.js, MongoDB, Elasticsearch, and AWS**, improving performance, deployment, and maintainability.
+- Developed a SaaS platform for health professionals in the U.S. to complete required courses and stay compliant with industry regulations.
+- Led the **R&D** team in evaluating technologies such as **Go, Prometheus, Grafana, and the TICK Stack** to improve platform performance, monitoring, and reliability.
+
+### Transportes Luz SAS (Colombia)
+
+**Software Developer** | Jan 2014 – Dec 2015 | Montería, Colombia
+
+_Regional transportation and logistics company_
+
+- Designed, developed, and maintained the company’s core operational desktop software using **C#, .NET, WPF, and MySQL**, which supported its logistics and operations for more than 5 years.
 
 ## Education
 
-Bachelor's Degree in Software and Telecommunications Engineering
-University of Cordoba
-01/2010 - 12/2015
-Monteria, Colombia
+**University of Córdoba** | Jan 2010 – Dec 2015 | Montería, Colombia
+
+Bachelor's Degree in Software Engineering and Telecommunications
 
 ## Languages
 
-English
+- English: Full professional
+- Spanish: Native
 
-Spanish
+## Skills
 
-## SKILLS
+### Languages
 
-### Programming Languages
-
-- Javascript
-- Typescript
-- Golang
+- JavaScript
+- TypeScript
+- Go
 - Bash
 
-### Web Development
+### Full-Stack Development
 
 - Node.js
 - React.js
 - Next.js
-- Adonis.js
-- Express.js
-- vue.js
 - HTML5
 - CSS3
 - WebSockets
 - SSE
+- GraphQL
 
-### Databases
+### Data & Messaging
 
 - PostgreSQL
 - MongoDB
 - DynamoDB
 - Elasticsearch
 - Redis
+- Kafka
 
-### Dev-ops & Infrastructure
+### DevOps & Infrastructure
 
 - Docker
 - Kubernetes
@@ -119,11 +128,22 @@ Spanish
 - OpenTelemetry
 - Prometheus
 - Grafana
+- GitHub Actions
+- CI/CD
+- Serverless
+- Observability
 
-### Cloud Platforms
+### Cloud
 
 - GCP
 - AWS
+
+### AI-Assisted Engineering
+
+- Claude Code
+- AI agents
+- Agent harnesses
+- Software factory
 
 ## Interests
 
@@ -133,4 +153,4 @@ I'm passionate about complex information systems—understanding how they operat
 Finance and Banking
 
 I have a strong interest in the inner workings of the financial system.
-I'm especially curious about how transactional services interconnect, support large-scale operations, and influence everyday life.
+I'm curious about how transactional services interconnect, support large-scale operations, and influence everyday life.
