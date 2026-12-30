@@ -1,0 +1,11 @@
+{
+  // The TURNSTILE_SECRET value is a Worker secret, set in Cloudflare and never committed.
+  "name": "contact-form",
+  "main": "contact-form.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "forms.pedrojimenezp.com", "custom_domain": true }],
+  "send_email": [{ "name": "EMAIL", "destination_address": "pedroj.jimenezp@gmail.com" }],
+  "observability": { "enabled": true }
+}
