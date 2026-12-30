@@ -1,6 +1,6 @@
 // Sends the form to the Worker in /worker, which emails it to Pedro.
 const ENDPOINT = 'https://forms.pedrojimenezp.com/';
-const TURNSTILE_SITE_KEY = '__SITE_KEY__';
+const TURNSTILE_SITE_KEY = '0x4AAAAAAHKCiboM_Xs0AVq9';
 
 const form = document.getElementById('contact-form');
 const button = form.querySelector('button');
