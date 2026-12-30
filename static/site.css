@@ -118,11 +118,11 @@ p { margin: 0 0 12px; }
   border-radius: 16px;
   background: var(--green-title);
   color: #14241d;
-  font-size: 17px;
+  font-size: 19px;
+  font-weight: 500;
   line-height: 1.35;
 }
 
-.title strong { font-size: 19px; font-weight: 500; }
 .more { display: inline-block; margin-top: 6px; font-weight: 500; }
 
 /* Jobs and highlights, joined by a vertical line */
