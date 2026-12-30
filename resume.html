@@ -18,6 +18,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600&amp;display=swap">
     <link rel="stylesheet" href="/static/site.css">
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" defer></script>
     <script src="/static/contact.js" defer></script>
   </head>
   <body>
@@ -130,10 +131,11 @@
               <h2 id="contact"><span class="badge"><svg class="icon" aria-hidden="true"><use href="/static/icons/sprite.svg#mail"></use></svg></span>Write to me</h2>
               <p>English or Spanish, both are fine. I'm also open to contract work, so tell me if you have something in mind.</p>
               <form id="contact-form" action="mailto:pedroj.jimenezp@gmail.com" method="post" enctype="text/plain">
-                <label>Your email<input type="email" name="email" autocomplete="email" required></label>
-                <label>Message<textarea name="message" rows="4" required></textarea></label>
+                <label>Your email<input type="email" name="email" autocomplete="email" maxlength="254" required></label>
+                <label>Message<textarea name="message" rows="4" maxlength="5000" required></textarea></label>
                 <button type="submit">Send</button>
-                <p class="hint">This opens your email app with the message ready to send.</p>
+                <div class="check"></div>
+                <p class="hint" role="status"></p>
               </form>
             </section>
           </div>
