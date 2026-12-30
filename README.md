@@ -26,8 +26,7 @@ Senior Full-Stack Software Engineer with over **11 years** of experience across 
 
 _EdTech platform for college and K-12 school search and discovery_
 
-- Currently working at Niche as a Senior Software Engineer, building **frontend and backend** software with **Go** and **TypeScript**.
-- Helping people find where they belong, by making it **easy, transparent, and free** to research and enroll in schools.
+- Niche helps people find where they belong. I work on making it **easy, transparent and free** to research schools and enroll in them, with **Go** and **TypeScript** on the **frontend and the backend**.
 
 ### Jobbatical (Europe)
 
