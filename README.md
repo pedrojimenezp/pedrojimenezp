@@ -12,8 +12,6 @@ With a strong sense of UI/UX and quality, I focus on delivering real value to th
 
 I currently work at Niche as a senior software engineer, with Go and TypeScript across frontend and backend, helping people find where they belong by making researching and enrolling in schools easy, transparent, and free.
 
-Main tools: TypeScript, JavaScript, Node.js, React, Next.js, Go, GraphQL, PostgreSQL, MongoDB, AWS, GCP, Docker, Kubernetes, Terraform.
-
 ## Highlights
 
 ### Otto
