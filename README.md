@@ -10,7 +10,7 @@ I have adapted to every shift in technology through continuous learning, and tod
 
 With a strong sense of UI/UX and quality, I focus on delivering real value to the companies I work for and to the people who use the products I help build.
 
-I currently work at Niche as a senior software engineer, with Go and TypeScript across frontend and backend, helping people find where they belong by making researching and enrolling in schools easy, transparent, and free.
+I currently work at [Niche](https://www.niche.com/) as a senior software engineer, with Go and TypeScript across frontend and backend, helping people find where they belong by making researching and enrolling in schools easy, transparent, and free.
 
 ## Highlights
 
