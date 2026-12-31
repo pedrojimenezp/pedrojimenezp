@@ -4,9 +4,15 @@
 
 **[pedrojimenezp.com](https://www.pedrojimenezp.com)** · [Full resume](https://www.pedrojimenezp.com/resume) · [Write to me](https://www.pedrojimenezp.com/#contact)
 
-I have over 11 years of experience across frontend, backend, servers, and infrastructure, with strong foundations in architecture design and algorithms. I have adapted to every shift in technology through continuous learning, and today I work at the forefront of AI-assisted engineering: using agents, tools, and harnesses daily, and building custom tools such as Otto, a fully automated software factory.
+I have over 11 years of experience across frontend, backend, servers, and infrastructure, with strong foundations in architecture design and algorithms.
+
+I have adapted to every shift in technology through continuous learning, and today I work at the forefront of AI-assisted engineering: using agents, tools, and harnesses daily, and building custom tools such as Otto, a fully automated software factory.
 
 With a strong sense of UI/UX and quality, I focus on delivering real value to the companies I work for and to the people who use the products I help build.
+
+I currently work at Niche as a senior software engineer, with Go and TypeScript across frontend and backend, helping people find where they belong by making researching and enrolling in schools easy, transparent, and free.
+
+Main tools: TypeScript, JavaScript, Node.js, React, Next.js, Go, GraphQL, PostgreSQL, MongoDB, AWS, GCP, Docker, Kubernetes, Terraform.
 
 ## Highlights
 
